@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LMS Admin</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand">Admin Panel</div>
+      <nav class="pill-links">
+        <a href="/">Home</a>
+        <a href="/instructor/">Instructor</a>
+        <a href="/student/">Student</a>
+      </nav>
+    </header>
+    <section>
+      <h2>Create User</h2>
+      <form id="createUserForm" class="card form">
+        <input name="name" placeholder="Name" required />
+        <input name="email" placeholder="Email" required />
+        <input name="password" placeholder="Password" required />
+        <select name="role">
+          <option value="INSTRUCTOR">Instructor</option>
+          <option value="STUDENT">Student</option>
+        </select>
+        <button type="submit">Create</button>
+      </form>
+      <div id="status" class="muted"></div>
+    </section>
+    <section>
+      <h2>Users</h2>
+      <ul id="userList"></ul>
+    </section>
+  </div>
+  <script type="module" src="/js/admin.js"></script>
+</body>
+</html>

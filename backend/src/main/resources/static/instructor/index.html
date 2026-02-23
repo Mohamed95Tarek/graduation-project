@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LMS Instructor</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand">Instructor Workspace</div>
+      <nav class="pill-links">
+        <a href="/">Home</a>
+        <a href="/admin/">Admin</a>
+        <a href="/student/">Student</a>
+      </nav>
+    </header>
+
+    <section>
+      <h2>Create Course</h2>
+      <form id="courseForm" class="card form">
+        <input name="title" placeholder="Title" required />
+        <input name="level" placeholder="Level" required />
+        <input name="subject" placeholder="Subject" required />
+        <input name="term" placeholder="Term" required />
+        <input name="section" placeholder="Section" required />
+        <textarea name="description" placeholder="Description"></textarea>
+        <label class="inline"><input type="checkbox" name="published" /> Published</label>
+        <button type="submit">Create</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>My Courses</h2>
+      <select id="courseList"></select>
+    </section>
+
+    <section class="grid-2">
+      <div>
+        <h3>Add Module</h3>
+        <form id="moduleForm" class="card form">
+          <input name="title" placeholder="Module title" required />
+          <input name="orderIndex" type="number" placeholder="Order" value="0" />
+          <button type="submit">Add Module</button>
+        </form>
+        <ul id="modulesList"></ul>
+      </div>
+      <div>
+        <h3>Add Assignment</h3>
+        <form id="assignmentForm" class="card form">
+          <input name="title" placeholder="Assignment title" required />
+          <input name="maxPoints" type="number" placeholder="Max points (100)" />
+          <button type="submit">Add Assignment</button>
+        </form>
+        <ul id="assignmentsList"></ul>
+      </div>
+    </section>
+  </div>
+  <script type="module" src="/js/instructor.js"></script>
+</body>
+</html>

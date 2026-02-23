@@ -1,0 +1,11 @@
+package com.example.lms.repository;
+
+import com.example.lms.domain.Quiz;
+import com.example.lms.domain.QuizQuestion;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.List;
+
+public interface QuizQuestionRepository extends JpaRepository<QuizQuestion, Long> {
+    List<QuizQuestion> findByQuizOrderByOrderIndexAsc(Quiz quiz);
+}

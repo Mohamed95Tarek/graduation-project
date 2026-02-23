@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LMS Login</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand">University LMS</div>
+      <nav class="pill-links">
+        <a href="/">Home</a>
+      </nav>
+    </header>
+    <section>
+      <h1>Sign in</h1>
+      <p class="muted">Use your email and password. Seed users exist in the database (admin@example.com, instructor@example.com, student1@example.com, password: <code>password</code>).</p>
+      <form id="loginForm" class="card form">
+        <input name="email" placeholder="Email" type="email" required>
+        <input name="password" placeholder="Password" type="password" required>
+        <button type="submit">Login</button>
+      </form>
+      <div id="loginStatus" class="muted"></div>
+    </section>
+  </div>
+  <script src="/js/api.js"></script>
+  <script src="/js/login.js"></script>
+</body>
+</html>

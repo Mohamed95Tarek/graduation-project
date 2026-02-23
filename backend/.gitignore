@@ -1,0 +1,21 @@
+# Maven / IDE
+target/
+.idea/
+.project
+.classpath
+.settings/
+*.iml
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+
+# Spring Boot
+spring.log
+
+# Uploads
+uploads/
+

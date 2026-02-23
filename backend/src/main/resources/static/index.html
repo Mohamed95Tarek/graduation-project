@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LMS Graduation Project</title>
+  <style>
+    :root {
+      --bg: #0b1021;
+      --panel: #111936;
+      --accent: #4fd1c5;
+      --text: #e5ecff;
+      --muted: #9fb3c8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at 20% 20%, rgba(79,209,197,0.08), transparent 30%), var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px;
+    }
+    .shell {
+      width: min(1100px, 95vw);
+      background: linear-gradient(145deg, rgba(17,25,54,0.95), rgba(17,25,54,0.75));
+      border: 1px solid rgba(79,209,197,0.25);
+      border-radius: 16px;
+      padding: 32px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.35);
+    }
+    header { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+    h1 { margin: 0; font-size: 28px; letter-spacing: 0.5px; }
+    .pill {
+      background: rgba(79,209,197,0.15);
+      color: var(--accent);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 14px;
+      border: 1px solid rgba(79,209,197,0.4);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin: 24px 0;
+    }
+    .card {
+      background: rgba(255,255,255,0.02);
+      border: 1px solid rgba(255,255,255,0.05);
+      border-radius: 12px;
+      padding: 16px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+    .card:hover { border-color: rgba(79,209,197,0.4); transform: translateY(-2px); }
+    .card h3 { margin: 0 0 8px; }
+    .card p { margin: 0; color: var(--muted); line-height: 1.4; }
+    .cta {
+      margin-top: 8px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    footer { color: var(--muted); font-size: 13px; text-align: right; }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <div>
+        <h1>University LMS</h1>
+        <div class="pill">Admins · Instructors · Students</div>
+      </div>
+      <div class="pill">Spring Boot · MySQL · HTML/CSS/JS</div>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Admin</h3>
+        <p>Create instructors & students, manage roles, oversee courses.</p>
+        <a class="cta" href="/admin/">Enter admin</a>
+      </div>
+      <div class="card">
+        <h3>Instructor</h3>
+        <p>Build courses by level/subject/term, assignments, quizzes, resources.</p>
+        <a class="cta" href="/instructor/">Enter instructor</a>
+      </div>
+      <div class="card">
+        <h3>Student</h3>
+        <p>Enroll, watch videos, submit work, take exams, track progress.</p>
+        <a class="cta" href="/student/">Enter student</a>
+      </div>
+      <div class="card">
+        <h3>Login</h3>
+        <p>Use seeded credentials to explore (password: <code>password</code>).</p>
+        <a class="cta" href="/login.html">Go to login</a>
+      </div>
+    </div>
+
+    <footer>Starter landing for graduation project</footer>
+  </div>
+</body>
+</html>
